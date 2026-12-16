@@ -29,8 +29,6 @@ cmake -B build -S .
 cmake --build build
 ```
 
-`./your_program.sh` builds and runs in one step, but requires `VCPKG_ROOT` to be set.
-
 ## Usage
 
 ```bash
