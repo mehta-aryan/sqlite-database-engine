@@ -23,8 +23,8 @@ An index scan is used for `companies.country` when the index `idx_companies_coun
 **Requirements:** a C++23-capable compiler and CMake 3.20+.
 
 ```bash
-git clone https://github.com/mehta-aryan/sqlite-implementation.git
-cd sqlite-implementation
+git clone https://github.com/mehta-aryan/sqlite-database-engine.git
+cd sqlite-database-engine
 cmake -B build -S .
 cmake --build build
 ```
